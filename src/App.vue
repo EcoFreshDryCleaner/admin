@@ -15,6 +15,7 @@ const pageInfo = computed(() => {
     '/promotions': { title: 'Promotions', subtitle: 'Manage your promotions and special offers' },
     '/services': { title: 'Services', subtitle: 'Manage your services and offerings' },
     '/orders': { title: 'Orders Management', subtitle: 'View and manage customer orders' },
+    '/customers': { title: 'Customers', subtitle: 'Manage customers and location groups' },
     '/promotions/new': {
       title: 'New Promotion',
       subtitle: 'Create a new promotion or special offer',
@@ -49,6 +50,7 @@ const navItems = [
   { path: '/promotions', label: 'Promotions', icon: 'fa-solid fa-chart-line' },
   { path: '/services', label: 'Services', icon: 'fa-solid fa-cogs' },
   { path: '/orders', label: 'Orders', icon: 'fa-solid fa-shopping-bag' },
+  { path: '/customers', label: 'Customers', icon: 'fa-solid fa-users' },
 ]
 
 const handleLogout = async () => {

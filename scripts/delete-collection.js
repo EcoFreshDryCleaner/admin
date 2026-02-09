@@ -30,7 +30,7 @@ const __filename = fileURLToPath(import.meta.url)
 const __dirname = dirname(__filename)
 
 // Load service account credentials
-const serviceAccountPath = join(__dirname, 'ecofresh-2690b-firebase-adminsdk-fbsvc-e9346d7220.json')
+const serviceAccountPath = join(__dirname, 'ecofresh-2690b-firebase-adminsdk-fbsvc-406e26889c.json')
 const serviceAccount = JSON.parse(readFileSync(serviceAccountPath, 'utf8'))
 
 // Initialize Firebase Admin SDK

@@ -62,6 +62,12 @@ const router = createRouter({
       component: () => import('../views/Orders.vue'),
       meta: { requiresAuth: true, requiresAdmin: true },
     },
+    {
+      path: '/customers',
+      name: 'Customers',
+      component: () => import('../views/Customers.vue'),
+      meta: { requiresAuth: true, requiresAdmin: true },
+    },
   ],
 })
 
